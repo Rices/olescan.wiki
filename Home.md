@@ -28,6 +28,6 @@ Requires a Windows OS and installation of the oletools utility. Please see https
 `pip install -U oletools`
 5. Download (https://github.com/Rices/olescan/raw/master/oletriage/bin/Debug/Debug.zip) or build olescan project and ensure the contents are extracted to "C:\olescan" or similar directory accessible by all target users (again, if necessary)
 6. Add "C:\olescan" to the system PATH environment variable. Either manually or via the below powershell command:<br/>
-`powershell $oldpath = (Get-ItemProperty -Path 'Registry::HKEY_LOCAL_MACHINE\System\CurrentControlSet\Control\Session Manager\Environment' -Name PATH).path; \`
- `$newpath = $oldpath + ';c:\olescan'; \`
+`powershell $oldpath = (Get-ItemProperty -Path 'Registry::HKEY_LOCAL_MACHINE\System\CurrentControlSet\Control\Session Manager\Environment' -Name PATH).path;`
+ `$newpath = $oldpath + ';c:\olescan';`
  `Set-ItemProperty -Path 'Registry::HKEY_LOCAL_MACHINE\System\CurrentControlSet\Control\Session Manager\Environment' -Name PATH -Value $newPath`
